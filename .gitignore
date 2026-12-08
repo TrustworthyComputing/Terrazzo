@@ -1,0 +1,60 @@
+# Build artifacts
+/build/
+/bench/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.vscode/
+.cache/
+__pycache__/
+.venv/
+/.mamba/
+*.sage.py
+
+# Executables
+*.out
+*.exe
+*.out.*
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+
+
+# NVIDIA-specific
+*.cu.d
+*.cubin
+*.ptx
+*.fatbin
+*.linkinfo
+*.nvcc.*
+
+# VS Code and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Documents
+*.[pP][dD][fF]
+
+# Editor compilation databases generated in build directories.
+compile_commands.json
+.clangd-cuda-shim/
+
+# Editor configuration (machine-specific paths)
+/.clangd
+
+# Artifact evaluation outputs
+/artifact/results/

@@ -1,0 +1,8 @@
+foreach(name ops bootstrap tiling)
+    add_executable(bench_${name} ${name}.cpp)
+    target_link_libraries(bench_${name} PRIVATE cuda_gl_lib)
+endforeach()
+add_executable(bench_bert bert.cpp)
+target_link_libraries(bench_bert PRIVATE gl_bert_lib)
+add_executable(bench_llama llama.cpp)
+target_link_libraries(bench_llama PRIVATE gl_llama_lib ${OPENBLAS_LIBRARY})
